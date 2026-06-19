@@ -2,7 +2,7 @@
 
 TinyInfer is a minimal C++17 LLM inference engine built with only the C++ standard library. It implements a tiny Transformer-style block, custom tensor operations, KV-cache based autoregressive generation, a toy tokenizer, tests, and a naive vs tiled matrix multiplication benchmark. The weights are randomly initialized, so the generated text is not meaningful; the goal is to show the inference architecture clearly.
 
-![TinyInfer demo output](assets/demo-output.png)
+![TinyInfer demo output](assets/demo-output.svg)
 
 ## Features
 
