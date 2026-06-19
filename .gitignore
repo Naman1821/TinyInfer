@@ -1,0 +1,5 @@
+tinyinfer
+test_ops
+*.o
+*.out
+.DS_Store
